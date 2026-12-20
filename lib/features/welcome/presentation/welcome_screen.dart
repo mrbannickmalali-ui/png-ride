@@ -143,7 +143,7 @@ class _WelcomeHero extends StatelessWidget {
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 border: Border.all(
-                  color: AppColors.white.withOpacity(0.06),
+                  color: const Color(0x0FFFFFFF),
                   width: 36,
                 ),
               ),
@@ -155,7 +155,7 @@ class _WelcomeHero extends StatelessWidget {
             child: Icon(
               Icons.route_rounded,
               size: 160,
-              color: AppColors.white.withOpacity(0.045),
+              color: const Color(0x0BFFFFFF),
             ),
           ),
           Padding(
@@ -197,10 +197,10 @@ class _WelcomeHero extends StatelessWidget {
                     vertical: 7,
                   ),
                   decoration: BoxDecoration(
-                    color: AppColors.white.withOpacity(0.1),
+                    color: const Color(0x1AFFFFFF),
                     borderRadius: BorderRadius.circular(20),
                     border: Border.all(
-                      color: AppColors.white.withOpacity(0.12),
+                      color: const Color(0x1FFFFFFF),
                     ),
                   ),
                   child: const Row(

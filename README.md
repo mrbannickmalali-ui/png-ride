@@ -13,13 +13,7 @@ booking or payment flows. Currency is identified as Papua New Guinea Kina
 
 ## Run the app
 
-Generate the native platform projects once from the repository root:
-
-```sh
-flutter create --platforms=android,ios .
-```
-
-Then fetch Flutter packages and launch on a connected device or simulator:
+Fetch Flutter packages and launch on a connected device or simulator:
 
 ```sh
 flutter pub get
@@ -44,6 +38,8 @@ lib/
   features/
     welcome/
       presentation/    Welcome screen
+android/               Android app and Gradle project
+ios/                   iOS Xcode project
 test/                  Widget tests
 ```
 

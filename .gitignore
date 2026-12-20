@@ -29,3 +29,4 @@ coverage/
 /ios/.symlinks/
 /ios/Flutter/Generated.xcconfig
 /ios/Flutter/flutter_export_environment.sh
+/ios/Flutter/ephemeral/
